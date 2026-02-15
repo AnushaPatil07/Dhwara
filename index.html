@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhwara Construction</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Dhwara</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#professionals">Professionals</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <input type="text" id="searchInput" placeholder="Search by city...">
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-overlay">
+        <h1>Dhwara Construction</h1>
+        <p>Building Trust. Designing Excellence.</p>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+        <div class="card">Civil Engineering</div>
+        <div class="card">Architectural Design</div>
+        <div class="card">Structural Consulting</div>
+        <div class="card">Project Management</div>
+    </div>
+</section>
+<section class="section" id="projects">
+    <h2>Our Projects</h2>
+
+    <select id="projectFilter">
+        <option value="all">Filter by City</option>
+        <option value="mumbai">Mumbai</option>
+        <option value="delhi">Delhi</option>
+        <option value="bangalore">Bangalore</option>
+        <option value="hyderabad">Hyderabad</option>
+    </select>
+
+    <div class="small-grid" id="projectContainer">
+        <!-- Projects injected by JS -->
+    </div>
+
+    <button id="loadMoreProjects" class="load-btn">Load More</button>
+</section>
+
+<section class="section" id="professionals">
+    <h2>Our Professionals</h2>
+
+    <select id="professionalFilter">
+        <option value="all">Filter by City</option>
+        <option value="mumbai">Mumbai</option>
+        <option value="delhi">Delhi</option>
+        <option value="bangalore">Bangalore</option>
+    </select>
+
+    <div class="small-grid" id="professionalContainer">
+        <!-- Professionals injected by JS -->
+    </div>
+
+    <button id="loadMoreProfessionals" class="load-btn">Load More</button>
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="section dark">
+    <h2>Testimonials</h2>
+    <div class="grid">
+        <div class="card">"Outstanding quality and timely delivery." – Client A</div>
+        <div class="card">"Professional and reliable team." – Client B</div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-container">
+        <div>
+            <h3>Dhwara Construction</h3>
+            <p>Email: info@dhwara.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Location: Mumbai, India</p>
+        </div>
+        <div>
+            <h4>Follow Us</h4>
+            <p>
+                Instagram | Facebook | LinkedIn
+            </p>
+        </div>
+    </div>
+    <p>© 2026 Dhwara Construction</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
